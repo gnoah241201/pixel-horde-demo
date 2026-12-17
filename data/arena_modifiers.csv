@@ -1,0 +1,9 @@
+﻿id,name,description
+arenamod_swamp,Swampy Grounds,All dudes have 50% reduced Run Speed.
+arenamod_careless,Reckless,Enemies have a 25% chance to ignore Taunts.
+arenamod_cauterized,Cauterized,Dude healing effects are reduced by 25%.
+arenamod_sharp,Serrated,"All enemies gain 25% Piercing, allowing a portion of their Attack Damage to pass through Temporary Health."
+arenamod_resilient,Resilient,Critical Hits against enemies have a 33% chance to land as normal hits instead.
+arenamod_raging,Frenzied,Enemies gain 2% Damage every second.
+arenamod_gas,Toxic Gas,Dudes take damage for 1% of their Max HP every second.
+arenamod_separator,Separator,Your Dudes start apart from each other unless a Relic overpowers this effect.

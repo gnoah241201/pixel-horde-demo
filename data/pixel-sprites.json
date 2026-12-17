@@ -1,0 +1,500 @@
+{
+  "version": 1,
+  "theme": "pixel-art",
+  "units": {
+    "sp_dude_basic": {
+      "width": 118,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_gym": {
+      "width": 162,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_farmer": {
+      "width": 172,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_mma": {
+      "width": 129,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_knight": {
+      "width": 162,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_cleric": {
+      "width": 148,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_wizard": {
+      "width": 153,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_paladin": {
+      "width": 189,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_warlock": {
+      "width": 179,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_bard": {
+      "width": 157,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_medic": {
+      "width": 122,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_ninja": {
+      "width": 177,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_zombie": {
+      "width": 135,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_vampire": {
+      "width": 134,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_ghost": {
+      "width": 184,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_frankendude": {
+      "width": 163,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_lich": {
+      "width": 174,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_skelly": {
+      "width": 164,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_samurai": {
+      "width": 165,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_general": {
+      "width": 139,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_viking": {
+      "width": 163,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_dude_spartan": {
+      "width": 171,
+      "height": 192,
+      "nativeFacing": 1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "dude"
+    },
+    "sp_baby": {
+      "width": 141,
+      "height": 160,
+      "nativeFacing": -1,
+      "targetWorldHeight": 175,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_rat_regular": {
+      "width": 160,
+      "height": 160,
+      "nativeFacing": -1,
+      "targetWorldHeight": 155,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_duck": {
+      "width": 112,
+      "height": 160,
+      "nativeFacing": -1,
+      "targetWorldHeight": 155,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_horse_ducksized": {
+      "width": 156,
+      "height": 160,
+      "nativeFacing": -1,
+      "targetWorldHeight": 175,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_duck_mallard": {
+      "width": 141,
+      "height": 168,
+      "nativeFacing": -1,
+      "targetWorldHeight": 190,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_duck_goose": {
+      "width": 176,
+      "height": 152,
+      "nativeFacing": -1,
+      "targetWorldHeight": 220,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_goat": {
+      "width": 159,
+      "height": 176,
+      "nativeFacing": -1,
+      "targetWorldHeight": 230,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_rat_king": {
+      "width": 176,
+      "height": 173,
+      "nativeFacing": -1,
+      "targetWorldHeight": 220,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_duck_canada_goose": {
+      "width": 160,
+      "height": 184,
+      "nativeFacing": -1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_wolf": {
+      "width": 192,
+      "height": 162,
+      "nativeFacing": -1,
+      "targetWorldHeight": 285,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_wolf_alpha": {
+      "width": 208,
+      "height": 184,
+      "nativeFacing": -1,
+      "targetWorldHeight": 350,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_ram": {
+      "width": 192,
+      "height": 163,
+      "nativeFacing": -1,
+      "targetWorldHeight": 270,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_bee_little": {
+      "width": 152,
+      "height": 146,
+      "nativeFacing": -1,
+      "targetWorldHeight": 145,
+      "footAnchorY": 0.72,
+      "kind": "enemy"
+    },
+    "sp_bee_big": {
+      "width": 184,
+      "height": 183,
+      "nativeFacing": -1,
+      "targetWorldHeight": 240,
+      "footAnchorY": 0.76,
+      "kind": "enemy"
+    },
+    "sp_pig_placeholder": {
+      "width": 192,
+      "height": 157,
+      "nativeFacing": -1,
+      "targetWorldHeight": 265,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_duck_horsesized": {
+      "width": 246,
+      "height": 256,
+      "nativeFacing": -1,
+      "targetWorldHeight": 760,
+      "footAnchorY": 0.94,
+      "kind": "boss"
+    },
+    "sp_gorilla_diamondback": {
+      "width": 256,
+      "height": 252,
+      "nativeFacing": -1,
+      "targetWorldHeight": 780,
+      "footAnchorY": 0.94,
+      "kind": "boss"
+    },
+    "sp_bear_grizzly": {
+      "width": 223,
+      "height": 224,
+      "nativeFacing": -1,
+      "targetWorldHeight": 440,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_horse_regular": {
+      "width": 185,
+      "height": 208,
+      "nativeFacing": -1,
+      "targetWorldHeight": 360,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_horse_stallion": {
+      "width": 193,
+      "height": 216,
+      "nativeFacing": -1,
+      "targetWorldHeight": 410,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_horse_unicorn": {
+      "width": 224,
+      "height": 222,
+      "nativeFacing": -1,
+      "targetWorldHeight": 440,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_badger_placeholder": {
+      "width": 176,
+      "height": 141,
+      "nativeFacing": -1,
+      "targetWorldHeight": 205,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_gorilla_regular": {
+      "width": 207,
+      "height": 216,
+      "nativeFacing": -1,
+      "targetWorldHeight": 400,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_gorilla_silverback": {
+      "width": 230,
+      "height": 240,
+      "nativeFacing": -1,
+      "targetWorldHeight": 520,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_puma": {
+      "width": 192,
+      "height": 137,
+      "nativeFacing": -1,
+      "targetWorldHeight": 255,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_leopard": {
+      "width": 192,
+      "height": 137,
+      "nativeFacing": -1,
+      "targetWorldHeight": 275,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_panther": {
+      "width": 196,
+      "height": 140,
+      "nativeFacing": -1,
+      "targetWorldHeight": 305,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_lioness": {
+      "width": 196,
+      "height": 140,
+      "nativeFacing": -1,
+      "targetWorldHeight": 295,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_lion": {
+      "width": 214,
+      "height": 216,
+      "nativeFacing": -1,
+      "targetWorldHeight": 370,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_tiger": {
+      "width": 214,
+      "height": 216,
+      "nativeFacing": -1,
+      "targetWorldHeight": 390,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_sabertooth": {
+      "width": 222,
+      "height": 224,
+      "nativeFacing": -1,
+      "targetWorldHeight": 430,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_bear_panda": {
+      "width": 185,
+      "height": 200,
+      "nativeFacing": -1,
+      "targetWorldHeight": 300,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_bear_placeholder": {
+      "width": 234,
+      "height": 240,
+      "nativeFacing": -1,
+      "targetWorldHeight": 490,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_bear_zombear": {
+      "width": 242,
+      "height": 248,
+      "nativeFacing": -1,
+      "targetWorldHeight": 560,
+      "footAnchorY": 0.94,
+      "kind": "enemy"
+    },
+    "sp_the_goat": {
+      "width": 255,
+      "height": 256,
+      "nativeFacing": -1,
+      "targetWorldHeight": 920,
+      "footAnchorY": 0.94,
+      "kind": "boss"
+    }
+  },
+  "backgrounds": {
+    "sp_bg_tile_grassy": {
+      "width": 756,
+      "height": 1344,
+      "ringFracX": 0.375,
+      "ringFracY": 0.25
+    },
+    "sp_bg_tile_snowy": {
+      "width": 756,
+      "height": 1344,
+      "ringFracX": 0.355,
+      "ringFracY": 0.245
+    },
+    "sp_bg_tile_darkland": {
+      "width": 756,
+      "height": 1344,
+      "ringFracX": 0.355,
+      "ringFracY": 0.245
+    },
+    "sp_bg_tile_gold": {
+      "width": 756,
+      "height": 1344,
+      "ringFracX": 0.355,
+      "ringFracY": 0.245
+    },
+    "sp_bg_tile_hell": {
+      "width": 756,
+      "height": 1344,
+      "ringFracX": 0.355,
+      "ringFracY": 0.252
+    },
+    "sp_bg_tile_posthell": {
+      "width": 756,
+      "height": 1344,
+      "ringFracX": 0.355,
+      "ringFracY": 0.252
+    }
+  }
+}

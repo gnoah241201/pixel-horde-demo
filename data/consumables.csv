@@ -1,0 +1,8 @@
+﻿id,name,price,half_price_relic,description
+meteor,Meteor,50,r_cosmic_geode,Deals 100 + 2 x round damage to all enemies in a chosen area (radius 1000). Dudes struck are knocked away unharmed.
+lightning_potion,Bottled Lightning,50,r_ion_storm,Deals 1000 + 100 x round damage split evenly among enemies struck and stuns them for 1 second.
+dude_juice,Dude Juice,100.0,,"Revives unconscious Dudes! If used in the Ranch, revives 10 Dudes. If used during battle, revives 5 Dudes with full HP."
+health_potion,Health Potion,50,pumpkin_latte,"Heals half of your Dudes for 50% of their Max HP, prioritizing those that are the most injured. Any overhealing is converted to Temporary Health."
+socialism_potion,Strange Spores,50,fairy_ring,"Your Dudes attune their spirits. Every second for 3 seconds, their HP is redistributed so they all have the same HP Percentage."
+clumpy_potion,Burner Phone,50,dudeplicator,Teleports a group of Dudes to a location of your choosing and grants them Temporary Health for 25% of their Max HP that lasts until depleted.
+cons_pocket_dice,Pocket Dice,50,loaded_dice,"Rerolls the Relics found in a Relic Stash, rerolls Flyers, and restocks the inventory of the Merchant Dude."

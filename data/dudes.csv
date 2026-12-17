@@ -1,0 +1,23 @@
+﻿id,name,tags,in_flyer_pool,best_run_required,temporary,max_hp,dps,attacks_per_sec,damage_per_hit,run_speed_mult,size,other_stats,ability
+basic,Regular Dude,,no,0,false,100.0,20.0,2.0,10.0,1,1,,Mob Mentality: Gains 2% bonus Damage and HP for every additional Regular Dude on your roster.
+gym,Gym Dude,athlete,no,0,false,150.0,20.0,1.6,12.5,1,3,Throw Chance=0.2,Spotter: Each Gym Dude on your roster grants 1% Damage to all Dudes.
+farmer,Farm Dude,worker,no,0,false,180.0,20.0,1.5,13.33,1,2,,Farmer's Carry: Gains 1% Damage and Max HP for every 3 non-Farmers on your roster.
+boxer,Boxer Dude,athlete,no,0,false,120.0,23.0,1.3,17.69,1,2,,"Concussive Blows: Boxer Dudes' killing blows create a shockwave, dealing damage to surrounding enemies."
+wizard,Wizard Dude,fantasy,yes,0,false,110.0,20.0,2.0,10.0,1.0,1,Crit Chance=0.1,"""I Cast Fireball"": The Wizard Dude casts a Fireball every 3 seconds at a random enemy, dealing damage equal to 50% of his DPS to all enemies in the blast area."
+paladin,Paladin Dude,fantasy,yes,0,false,180.0,24.0,1.2,20.0,1.0,2,,"#Blessed: At the start of the round, the Paladin Dude Blesses 2 random Dudes. The Blessing reduces damage taken by 10% and redirects 20% of the remaining damage to the Paladin Dude instead."
+bard,Bard Dude,fantasy,yes,0,false,120.0,22.0,2.4,9.167,1.1,1,Evasion=0.1,"Four Chord Song: Every 4 attacks, the Bard Dude plays a Song that inspires 4 random Dudes, increasing their Damage and Run Speed by 4% for 4 seconds. This effect stacks up to 4 times."
+warlock,Warlock Dude,fantasy,yes,0,false,180.0,20.0,2.0,10.0,1.4,2,Crit Chance=0.05,Pact: The Warlock Dude has made a pact with an evil being. 90% of his damage taken gets stored in his Pact and spread out over 4 seconds.
+cleric,Cleric Dude,fantasy,yes,0,false,130.0,20.0,1.4,14.29,1.0,1,Evasion=0.05,"Divine Pulse: Every 2 seconds, the Cleric Dude creates a Pulse at the most-injured Dude. The Pulse heals nearby injured Dudes for 100% of the Cleric Dude's DPS, split evenly among them."
+knight,Knight Dude,warrior,yes,0,false,230.0,20.0,1.6,12.5,0.75,3,Crit Chance=0.05,"Taunting Presence: Every 3 seconds, the Knight Dude Taunts up to 5 nearby enemies to focus their attacks on him."
+medic,Medic Dude,warrior,yes,0,false,120.0,20.0,2.0,10.0,1.3,0,Healing=10; Crit Chance=0.05,Triage: Heals the 3 most-injured Dudes every time the Medic Dude deals a total of 50 damage.
+ninja,Ninja Dude,warrior,yes,0,false,120.0,20.0,2.5,8.0,1.8,1,Crit Chance=0.1; Evasion=0.1,"Shuriken Throw: When his Attack lands a Critical Hit, the Ninja Dude throws 2 Shurikens at nearby enemies, dealing 50% Attack Damage to each enemy they pass through. Shurikens can hit up to 4 enemies before they break."
+zombie,Zombie Dude,undead,yes,0,false,200.0,20.0,1.3,15.38,0.65,1,Knockout Rounds=1,"Undead Hunger: Gains 25% Cleave for every unconscious Dude. Zombie Dudes barely have a brain, so they recover from Knockouts after only 1 round."
+vampire,Vampire Dude,undead,yes,0,false,120.0,22.0,3.0,7.333,1,1,,Blood Sucker: Heals for 30% of damage dealt.
+ghost,Ghost Dude,undead,yes,0,false,120.0,20.0,2.4,8.333,1.5,0,,"Phase Shift: When the Ghost Dude lands an attack, he has a 20% chance to equalize the HP between the healthiest Dude and the most-injured Dude, and then heal both Dudes for 100% of his Attack Damage."
+frankendude,FrankenDude,undead,yes,0,false,150.0,20.0,1.2,16.67,0.5,2,Cleave=0.5,Borrow Organs: Gains 1% Max HP and 3% Damage for each unconscious Dude.
+necromancer,Necrodude,undead,yes,10,false,120.0,20.0,1.3,15.38,0.8,1,,"Skeledude Summoner: Summons a Skeledude at the start of each battle. If the Skeledude is defeated, the Necrodude will summon a new one after 5 seconds. Defeated Skeledudes count as Unconscious Dudes."
+skeleton,Skeledude,undead,no,0,true,70.0,14.0,2.0,7.0,1.0,0,,
+samurai,Samurai Dude,warrior,yes,0,false,120.0,25.0,1.4,17.86,1.5,1,Crit Chance=0.1,"Battle Experience: Every 3 seconds, the Samurai Dude dashes to the lowest-HP enemy on the battlefield to help finish it off."
+general,General Dude,warrior,yes,10,false,120.0,20.0,2.0,10.0,1.0,1,Crit Chance=0.05,"Tactical Redirect: Every 4 seconds, the General Dude commands a random Dude of the type immediately below him on the Roster to Taunt up to 3 nearby enemies."
+viking,Viking Dude,warrior,yes,0,false,125.0,24.0,2.0,12.0,1.25,1,Crit Chance=0.05,"Berserker Rage: Each time the Viking Dude deals damage to an enemy, he has a 5% chance to go Berserk, gaining 50% Attack Speed and Run Speed for 3 seconds."
+spartan,Spartan Dude,warrior,yes,0,false,140.0,22.0,1.4,15.71,1.0,2,Crit Chance=0.05,Phalanx: The Spartan Dude has a 20% chance to block attacks aimed at nearby Dudes.
